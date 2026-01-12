@@ -1,0 +1,3 @@
+nginx/certs/
+postgres_data
+/.env
